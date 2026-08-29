@@ -2,6 +2,8 @@
 
 Welcome to my personal portfolio website! 👋
 
+[Visit My Portfolio]https://vanitha-portfolio-gevq-seven.vercel.app/
+
 I am **Vanitha Sivananthan**, a BICT undergraduate, web developer, UI/UX designer, and machine learning enthusiast. This portfolio showcases my skills, projects, education, certifications, and experience in technology.
 
 ## ✨ About Me
