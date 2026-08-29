@@ -211,6 +211,24 @@ export const projectsData: Project[] = [
     githubUrl: "https://github.com/vanithasivananthan/farmers-management-system",
     image: "/projects/farmers-ms.jpg",
   },
+  {
+    id: "student-ms",
+    title: "Student Task Management System",
+    category: "Web Application",
+    description: "A full-featured student task management portal enabling task assignment, progress tracking, deadline management, and academic performance monitoring.",
+    longDescription: "A comprehensive web-based Student Task Management System designed to help students and educators organize academic workloads efficiently. The platform allows teachers to assign tasks, set deadlines, and monitor individual student progress, while students can track their pending tasks, submit work, and view performance analytics — all through an intuitive and responsive interface.",
+    features: [
+      "Student & Teacher Role-Based Authentication",
+      "Task Assignment with Deadline & Priority Management",
+      "Real-Time Task Progress & Status Tracking",
+      "Submission Portal with File Upload Support",
+      "Performance Dashboard & Academic Analytics",
+      "Notification System for Upcoming Deadlines",
+    ],
+    technologies: ["PHP", "MySQL", "Bootstrap", "JavaScript", "HTML5/CSS3"],
+    githubUrl: "https://github.com/vanithasivananthan/student-task-management",
+    image: "/projects/student-ms.jpg",
+  },
 ];
 
 export const researchData = {

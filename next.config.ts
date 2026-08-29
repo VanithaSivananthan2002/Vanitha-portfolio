@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  serverExternalPackages: ["mongoose", "mongodb"],
 };
 
 export default nextConfig;

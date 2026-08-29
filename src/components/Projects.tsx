@@ -18,6 +18,8 @@ export function Projects() {
         return "from-pink-600 via-purple-700 to-slate-900";
       case "farmers-ms":
         return "from-amber-600 via-orange-700 to-slate-900";
+      case "student-ms":
+        return "from-violet-600 via-cyan-700 to-slate-900";
       default:
         return "from-primary via-blue-700 to-slate-900";
     }

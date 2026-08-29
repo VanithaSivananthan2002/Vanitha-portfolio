@@ -161,47 +161,46 @@ export function Hero({ onOpenCVModal }: HeroProps) {
             <div className="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96">
               {/* Outer Decorative Ring */}
               <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-primary via-accent to-blue-600 p-1 animate-spin-slow blur-sm opacity-70" />
-              <div className="absolute inset-2 rounded-full glass-card p-2 flex items-center justify-center overflow-hidden">
-                {/* Visual Avatar Element */}
-                <div className="w-full h-full rounded-full bg-gradient-to-br from-slate-900 to-slate-950 flex flex-col items-center justify-center p-6 text-center border border-accent/20 relative group">
-                  {/* Visual Profile Picture Avatar */}
-                  <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden mb-4 shadow-xl group/img">
-                    {personalData.profileImage && (
-                      <img
-                        src={personalData.profileImage}
-                        alt={personalData.name}
-                        className="w-full h-full object-cover rounded-full border-2 border-accent transition-transform duration-300 group-hover/img:scale-110"
-                        onError={(e) => {
-                          (e.target as HTMLElement).style.display = "none";
-                          const fb = document.getElementById("hero-avatar-fallback");
-                          if (fb) fb.style.display = "flex";
-                        }}
-                      />
-                    )}
-                    <div
-                      id="hero-avatar-fallback"
-                      style={{ display: personalData.profileImage ? "none" : "flex" }}
-                      className="w-full h-full rounded-full bg-primary/20 border-2 border-accent items-center justify-center text-4xl font-extrabold text-accent shadow-inner"
-                    >
-                      VS
-                    </div>
-                  </div>
-                  <h3 className="text-xl font-bold text-white font-display">{personalData.name}</h3>
-                  <p className="text-xs text-accent mt-1 font-mono">BICT @ Rajarata University</p>
-
-                  {/* Tech Stack Floating Badges */}
-                  <div className="absolute bottom-6 flex items-center gap-2">
-                    <span className="px-2.5 py-1 rounded-full bg-primary/30 border border-primary/40 text-[10px] text-blue-200 font-semibold">
-                      React & Next
-                    </span>
-                    <span className="px-2.5 py-1 rounded-full bg-accent/30 border border-accent/40 text-[10px] text-sky-200 font-semibold">
-                      UI/UX Figma
-                    </span>
-                    <span className="px-2.5 py-1 rounded-full bg-indigo-500/30 border border-indigo-400/40 text-[10px] text-indigo-200 font-semibold">
-                      Python ML
-                    </span>
-                  </div>
+              <div className="absolute inset-2 rounded-full overflow-hidden shadow-2xl group">
+                {/* Full-size Profile Picture */}
+                {personalData.profileImage ? (
+                  <img
+                    src={personalData.profileImage}
+                    alt={personalData.name}
+                    className="w-full h-full object-cover rounded-full transition-transform duration-500 group-hover:scale-105"
+                    onError={(e) => {
+                      (e.target as HTMLElement).style.display = "none";
+                      const fb = document.getElementById("hero-avatar-fallback");
+                      if (fb) fb.style.display = "flex";
+                    }}
+                  />
+                ) : null}
+                {/* Fallback Initials Avatar */}
+                <div
+                  id="hero-avatar-fallback"
+                  style={{ display: personalData.profileImage ? "none" : "flex" }}
+                  className="w-full h-full rounded-full bg-gradient-to-br from-slate-900 to-slate-950 border border-accent/20 items-center justify-center text-6xl font-extrabold text-accent"
+                >
+                  VS
                 </div>
+                {/* Name overlay at bottom */}
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent px-4 pt-6 pb-4 text-center rounded-b-full">
+                  <h3 className="text-base font-bold text-white font-display leading-tight">{personalData.name}</h3>
+                  <p className="text-[10px] text-accent font-mono">BICT @ Rajarata University</p>
+                </div>
+              </div>
+
+              {/* Tech Stack Floating Badges */}
+              <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-2">
+                <span className="px-2.5 py-1 rounded-full bg-primary/30 border border-primary/40 text-[10px] text-blue-200 font-semibold backdrop-blur-sm">
+                  React &amp; Next
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-accent/30 border border-accent/40 text-[10px] text-sky-200 font-semibold backdrop-blur-sm">
+                  UI/UX Figma
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-indigo-500/30 border border-indigo-400/40 text-[10px] text-indigo-200 font-semibold backdrop-blur-sm">
+                  Python ML
+                </span>
               </div>
 
               {/* Floating Stat Pill 1 */}
