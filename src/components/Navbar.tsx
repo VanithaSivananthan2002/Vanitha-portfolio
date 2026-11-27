@@ -52,7 +52,7 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass-nav py-3 shadow-lg shadow-blue-950/5" : "bg-transparent py-5"
+        scrolled ? "glass-nav py-3 shadow-lg shadow-emerald-950/5" : "bg-transparent py-5"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -62,11 +62,11 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
             href="#hero"
             className="flex items-center gap-2.5 text-xl font-extrabold tracking-tight group"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-accent flex items-center justify-center text-white shadow-md shadow-primary/20 group-hover:scale-105 transition-transform duration-300">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-md shadow-emerald-600/25 group-hover:scale-105 transition-transform duration-300">
               <Code2 className="w-5 h-5" />
             </div>
             <span className="text-gray-900 dark:text-white font-display">
-              Vanitha<span className="text-primary font-bold">.S</span>
+              Vanitha<span className="text-emerald-600 dark:text-teal-400 font-bold">.S</span>
             </span>
           </a>
 
@@ -80,8 +80,8 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
                   href={link.href}
                   className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                     isActive
-                      ? "text-primary dark:text-accent bg-primary/10 font-semibold"
-                      : "text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-accent hover:bg-gray-100 dark:hover:bg-slate-800/50"
+                      ? "text-emerald-700 dark:text-teal-300 bg-emerald-500/10 font-semibold"
+                      : "text-gray-600 dark:text-gray-300 hover:text-emerald-700 dark:hover:text-teal-300 hover:bg-emerald-500/5"
                   }`}
                 >
                   {link.name}
@@ -96,19 +96,19 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
             <button
               onClick={toggleTheme}
               aria-label="Toggle dark/light theme"
-              className="p-2.5 rounded-xl text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-slate-800/80 transition-all duration-200 border border-gray-200 dark:border-slate-800"
+              className="p-2.5 rounded-xl text-gray-600 dark:text-gray-300 hover:bg-emerald-500/10 transition-all duration-200 border border-emerald-200/70 dark:border-emerald-800/60"
             >
               {theme === "dark" ? (
                 <Sun className="w-5 h-5 text-amber-400 animate-spin-slow" />
               ) : (
-                <Moon className="w-5 h-5 text-primary" />
+                <Moon className="w-5 h-5 text-emerald-700" />
               )}
             </button>
 
             {/* Download CV Button */}
             <button
               onClick={onOpenCVModal}
-              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-primary to-accent hover:from-blue-600 hover:to-sky-500 text-white text-sm font-semibold shadow-md shadow-primary/25 hover:shadow-lg hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-200"
+              className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white text-sm font-semibold shadow-md shadow-emerald-600/25 hover:shadow-lg hover:shadow-emerald-600/35 hover:-translate-y-0.5 transition-all duration-200"
             >
               <Download className="w-4 h-4" />
               <span>Download CV</span>
@@ -120,19 +120,19 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
             <button
               onClick={toggleTheme}
               aria-label="Toggle dark/light theme"
-              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-slate-800"
+              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-emerald-500/10"
             >
               {theme === "dark" ? (
                 <Sun className="w-5 h-5 text-amber-400" />
               ) : (
-                <Moon className="w-5 h-5 text-primary" />
+                <Moon className="w-5 h-5 text-emerald-700" />
               )}
             </button>
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle navigation menu"
-              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-slate-800"
+              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-emerald-500/10"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -142,24 +142,24 @@ export function Navbar({ onOpenCVModal }: NavbarProps) {
 
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
-        <div className="md:hidden glass-nav border-t border-gray-200 dark:border-slate-800 px-4 pt-3 pb-6 space-y-2 mt-3 animate-in slide-in-from-top duration-200">
+        <div className="md:hidden glass-nav border-t border-emerald-200/70 dark:border-emerald-900/60 px-4 pt-3 pb-6 space-y-2 mt-3 animate-in slide-in-from-top duration-200">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-primary/10 hover:text-primary dark:hover:text-accent transition-colors"
+              className="block px-3 py-2.5 rounded-lg text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-emerald-500/10 hover:text-emerald-700 dark:hover:text-teal-300 transition-colors"
             >
               {link.name}
             </a>
           ))}
-          <div className="pt-2 border-t border-gray-200 dark:border-slate-800/60">
+          <div className="pt-2 border-t border-emerald-200/70 dark:border-emerald-900/60">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
                 onOpenCVModal();
               }}
-              className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-primary to-accent text-white font-semibold shadow-md"
+              className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold shadow-md"
             >
               <Download className="w-4 h-4" />
               <span>Download CV</span>

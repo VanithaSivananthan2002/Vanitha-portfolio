@@ -9,31 +9,31 @@ export function GitHubSection() {
   const topLanguages = [
     { name: "Python", percentage: 42, color: "bg-emerald-500" },
     { name: "JavaScript", percentage: 28, color: "bg-amber-400" },
-    { name: "PHP", percentage: 18, color: "bg-indigo-400" },
-    { name: "HTML/CSS", percentage: 12, color: "bg-sky-400" },
+    { name: "PHP", percentage: 18, color: "bg-violet-400" },
+    { name: "HTML/CSS", percentage: 12, color: "bg-teal-400" },
   ];
 
   const featuredRepos = [
     {
-      name: "corn-disease-detection",
-      description: "Machine learning CNN model & Random Forest classifier for maize leaf pathology detection.",
+      name: "cornai-corn-disease-classification",
+      description: "MERN stack & Python CNN system for corn leaf disease classification and AI treatment advice.",
       stars: 12,
       forks: 4,
       language: "Python",
     },
     {
-      name: "homeya-smart-home-iot",
-      description: "Flutter mobile app & ESP32 firmware for smart switch & motion detection with AWS IoT.",
+      name: "byte-nest-smart-home-iot",
+      description: "Flutter mobile app & ESP8266/ESP32-CAM smart home IoT system with AWS IoT Core & Firebase.",
       stars: 9,
       forks: 3,
       language: "Flutter",
     },
     {
-      name: "beauty-parlour-management",
-      description: "PHP MySQL web application for customer booking and service CRUD operations.",
+      name: "taskmeld-assignment-manager",
+      description: "React.js, React Router & Supabase web application for university assignment tracking.",
       stars: 8,
       forks: 2,
-      language: "PHP",
+      language: "JavaScript",
     },
   ];
 
@@ -68,7 +68,7 @@ export function GitHubSection() {
             >
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-slate-900 text-white flex items-center justify-center border border-slate-700 shadow-md">
+                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 text-white flex items-center justify-center shadow-md shadow-emerald-600/20">
                     <Github className="w-6 h-6" />
                   </div>
                   <div>
@@ -157,14 +157,14 @@ export function GitHubSection() {
               </div>
 
               {/* Simulated Git Contribution Heatmap Grid */}
-              <div className="p-4 rounded-2xl bg-slate-950 border border-slate-800 overflow-x-auto">
+              <div className="p-4 rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 overflow-x-auto">
                 <div className="grid grid-flow-col grid-rows-7 gap-1.5 min-w-[500px]">
                   {Array.from({ length: 140 }).map((_, i) => {
                     const intensities = [
-                      "bg-slate-900 border-slate-800",
-                      "bg-emerald-950 border-emerald-900",
-                      "bg-emerald-700 border-emerald-600",
-                      "bg-emerald-500 border-emerald-400",
+                      "bg-zinc-100 border-zinc-200 dark:bg-zinc-900 dark:border-zinc-800",
+                      "bg-emerald-200 border-emerald-300 dark:bg-emerald-950 dark:border-emerald-900",
+                      "bg-emerald-400 border-emerald-500 dark:bg-emerald-700 dark:border-emerald-600",
+                      "bg-emerald-600 border-emerald-700 dark:bg-emerald-500 dark:border-emerald-400",
                     ];
                     const randomIntensity = intensities[Math.floor((i * 13 + 7) % intensities.length)];
                     return (
@@ -176,13 +176,13 @@ export function GitHubSection() {
                     );
                   })}
                 </div>
-                <div className="flex justify-between items-center text-[10px] text-slate-400 mt-3 pt-2 border-t border-slate-800">
+                <div className="flex justify-between items-center text-[10px] text-zinc-500 dark:text-zinc-400 mt-3 pt-2 border-t border-zinc-200 dark:border-zinc-800">
                   <span>Less activity</span>
                   <div className="flex items-center gap-1">
-                    <span className="w-2.5 h-2.5 rounded-sm bg-slate-900 border border-slate-800" />
-                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-950" />
-                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-700" />
-                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" />
+                    <span className="w-2.5 h-2.5 rounded-sm bg-zinc-100 border border-zinc-200 dark:bg-zinc-900 dark:border-zinc-800" />
+                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-200 dark:bg-emerald-950" />
+                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-400 dark:bg-emerald-700" />
+                    <span className="w-2.5 h-2.5 rounded-sm bg-emerald-600 dark:bg-emerald-500" />
                   </div>
                   <span>More activity</span>
                 </div>

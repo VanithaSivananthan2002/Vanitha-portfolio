@@ -4,24 +4,30 @@
 
 @layer base {
   :root {
-    --bg-color: #f8fafc;
-    --text-color: #0f172a;
-    --card-bg: rgba(255, 255, 255, 0.7);
-    --card-border: rgba(37, 99, 235, 0.15);
-    --nav-bg: rgba(255, 255, 255, 0.8);
+    --bg-color: #f4faf7;
+    --text-color: #0f1f1a;
+    --card-bg: rgba(255, 255, 255, 0.82);
+    --card-border: rgba(5, 150, 105, 0.16);
+    --nav-bg: rgba(244, 250, 247, 0.86);
+    --scrollbar-track: #e6f4ee;
+    --scrollbar-thumb: #059669;
+    --scrollbar-thumb-hover: #0d9488;
   }
 
   .dark {
-    --bg-color: #0b1120;
-    --text-color: #f8fafc;
-    --card-bg: rgba(15, 23, 42, 0.65);
-    --card-border: rgba(56, 189, 248, 0.15);
-    --nav-bg: rgba(15, 23, 42, 0.85);
+    --bg-color: #07130f;
+    --text-color: #f0fdf9;
+    --card-bg: rgba(11, 29, 23, 0.72);
+    --card-border: rgba(45, 212, 191, 0.18);
+    --nav-bg: rgba(7, 19, 15, 0.86);
+    --scrollbar-track: rgba(7, 19, 15, 0.9);
+    --scrollbar-thumb: #10b981;
+    --scrollbar-thumb-hover: #2dd4bf;
   }
 
   html {
     scroll-behavior: smooth;
-    color-scheme: dark light;
+    color-scheme: light dark;
   }
 
   body {
@@ -47,8 +53,13 @@
 
 .glass-card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.25);
-  border-color: rgba(56, 189, 248, 0.4);
+  box-shadow: 0 12px 30px -10px rgba(5, 150, 105, 0.22);
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.dark .glass-card-hover:hover {
+  box-shadow: 0 12px 30px -10px rgba(20, 184, 166, 0.25);
+  border-color: rgba(45, 212, 191, 0.45);
 }
 
 .glass-nav {
@@ -60,13 +71,25 @@
 
 /* Text Gradients */
 .text-gradient {
-  background: linear-gradient(135deg, #2563eb 0%, #38bdf8 50%, #818cf8 100%);
+  background: linear-gradient(135deg, #047857 0%, #059669 45%, #0d9488 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient {
+  background: linear-gradient(135deg, #34d399 0%, #2dd4bf 55%, #a7f3d0 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-accent {
-  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+  background: linear-gradient(135deg, #059669 0%, #14b8a6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient-accent {
+  background: linear-gradient(135deg, #2dd4bf 0%, #6ee7b7 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -74,16 +97,16 @@
 /* Background Ambient Glows */
 .bg-mesh-dark {
   background-image: 
-    radial-gradient(at 15% 15%, rgba(37, 99, 235, 0.18) 0px, transparent 50%),
-    radial-gradient(at 85% 25%, rgba(56, 189, 248, 0.15) 0px, transparent 50%),
-    radial-gradient(at 50% 75%, rgba(129, 140, 248, 0.12) 0px, transparent 50%);
+    radial-gradient(at 15% 15%, rgba(16, 185, 129, 0.18) 0px, transparent 50%),
+    radial-gradient(at 85% 25%, rgba(20, 184, 166, 0.15) 0px, transparent 50%),
+    radial-gradient(at 50% 75%, rgba(110, 231, 183, 0.08) 0px, transparent 50%);
 }
 
 .bg-mesh-light {
   background-image: 
-    radial-gradient(at 15% 15%, rgba(37, 99, 235, 0.08) 0px, transparent 50%),
-    radial-gradient(at 85% 25%, rgba(56, 189, 248, 0.1) 0px, transparent 50%),
-    radial-gradient(at 50% 75%, rgba(147, 197, 253, 0.08) 0px, transparent 50%);
+    radial-gradient(at 15% 15%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+    radial-gradient(at 85% 25%, rgba(20, 184, 166, 0.12) 0px, transparent 50%),
+    radial-gradient(at 50% 75%, rgba(245, 158, 11, 0.06) 0px, transparent 50%);
 }
 
 /* Custom Scrollbar */
@@ -92,16 +115,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(15, 23, 42, 0.8);
+  background: var(--scrollbar-track);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2563eb;
+  background: var(--scrollbar-thumb);
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #38bdf8;
+  background: var(--scrollbar-thumb-hover);
 }
 
 /* Cursor Glow Overlay */
@@ -111,8 +134,12 @@
   width: 400px;
   height: 400px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, rgba(37, 99, 235, 0.04) 45%, transparent 70%);
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.1) 0%, rgba(20, 184, 166, 0.04) 45%, transparent 70%);
   transform: translate(-50%, -50%);
   z-index: 9999;
   transition: transform 0.08s ease-out;
+}
+
+.dark .cursor-glow-dot {
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.14) 0%, rgba(16, 185, 129, 0.05) 45%, transparent 70%);
 }

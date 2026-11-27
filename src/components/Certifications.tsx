@@ -7,11 +7,11 @@ import { motion } from "framer-motion";
 
 export function Certifications() {
   const getCertIcon = (title: string) => {
-    if (title.includes("Python")) return <Code className="w-5 h-5 text-emerald-400" />;
-    if (title.includes("Web Design")) return <Layers className="w-5 h-5 text-sky-400" />;
-    if (title.includes("Project Management")) return <ShieldCheck className="w-5 h-5 text-indigo-400" />;
-    if (title.includes("JavaScript")) return <FileCode className="w-5 h-5 text-amber-400" />;
-    if (title.includes("UI/UX")) return <Layers className="w-5 h-5 text-purple-400" />;
+    if (title.includes("Python")) return <Code className="w-5 h-5 text-emerald-500 dark:text-emerald-400" />;
+    if (title.includes("Web Design")) return <Layers className="w-5 h-5 text-teal-500 dark:text-teal-400" />;
+    if (title.includes("Project Management")) return <ShieldCheck className="w-5 h-5 text-rose-500 dark:text-rose-400" />;
+    if (title.includes("JavaScript")) return <FileCode className="w-5 h-5 text-amber-500 dark:text-amber-400" />;
+    if (title.includes("UI/UX")) return <Layers className="w-5 h-5 text-purple-500 dark:text-purple-400" />;
     return <Award className="w-5 h-5 text-primary dark:text-accent" />;
   };
 

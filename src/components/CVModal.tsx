@@ -49,10 +49,10 @@ TECHNICAL SKILLS:
 - Design: UI/UX Wireframing, Prototyping
 
 FEATURED PROJECTS:
-1. Corn Disease Detection ML (Python, TensorFlow, OpenCV)
-2. Homeya Smart Home IoT System (Flutter, ESP32, AWS IoT)
-3. Beauty Parlour Management System (PHP, MySQL, Bootstrap)
-4. Farmers Management System (PHP, MySQL, Bootstrap)
+1. TaskMeld – Assignment Management Web Application (React.js, React Router, Styled Components, Supabase)
+2. Byte Nest – Integrated Smart Home IoT System (Flutter, Dart, AWS IoT Core, Firebase, ESP8266, ESP32-CAM)
+3. Parlour Management System – Web Application (HTML, CSS, PHP, MySQL)
+4. CornAI – Corn Disease Classification System (MERN Stack, Python, TensorFlow, CNN, Random Forest, OpenCV, MongoDB)
 
 ACHIEVEMENTS:
 - Undergraduate Research Symposium Presenter
@@ -105,7 +105,7 @@ ACHIEVEMENTS:
 
           <button
             onClick={handleDownload}
-            className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-primary to-accent hover:from-blue-600 hover:to-sky-500 text-white font-bold text-sm shadow-lg shadow-primary/30 hover:scale-105 transition-all"
+            className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 hover:scale-105 transition-all"
           >
             <Download className="w-4 h-4" />
             <span>Download CV File</span>
@@ -117,11 +117,11 @@ ACHIEVEMENTS:
           {/* Quick Contact Line */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 rounded-2xl bg-gray-100/70 dark:bg-slate-800/60 text-xs">
             <div className="flex items-center gap-2">
-              <Mail className="w-4 h-4 text-primary shrink-0" />
+              <Mail className="w-4 h-4 text-primary dark:text-accent shrink-0" />
               <span className="truncate">{personalData.email}</span>
             </div>
             <div className="flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-accent shrink-0" />
+              <MapPin className="w-4 h-4 text-primary dark:text-accent shrink-0" />
               <span className="truncate">{personalData.location}</span>
             </div>
           </div>
@@ -178,7 +178,7 @@ ACHIEVEMENTS:
           </button>
           <button
             onClick={handleDownload}
-            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-primary text-white font-bold text-sm"
+            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold text-sm transition-colors"
           >
             <Download className="w-4 h-4" />
             <span>Download CV</span>

@@ -33,7 +33,7 @@ export function Skills() {
       : skillCategoriesData.filter((cat) => cat.category === activeCategory);
 
   return (
-    <section id="skills" className="py-20 relative bg-slate-50/50 dark:bg-slate-900/40">
+    <section id="skills" className="py-20 relative bg-emerald-50/40 dark:bg-emerald-950/25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
@@ -57,8 +57,8 @@ export function Skills() {
               onClick={() => setActiveCategory(cat)}
               className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 ${
                 activeCategory === cat
-                  ? "bg-primary text-white shadow-md shadow-primary/30"
-                  : "glass-card text-gray-700 dark:text-slate-300 hover:border-primary/40"
+                  ? "bg-gradient-to-r from-emerald-600 to-teal-500 text-white shadow-md shadow-emerald-600/25"
+                  : "glass-card text-gray-700 dark:text-slate-300 hover:border-emerald-500/40"
               }`}
             >
               {getCategoryIcon(cat)}
@@ -108,7 +108,7 @@ export function Skills() {
                         whileInView={{ width: `${skill.level}%` }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.1 }}
-                        className="h-full bg-gradient-to-r from-primary via-blue-500 to-accent rounded-full"
+                        className="h-full bg-gradient-to-r from-emerald-600 via-teal-500 to-emerald-400 rounded-full"
                       />
                     </div>
                   </motion.div>

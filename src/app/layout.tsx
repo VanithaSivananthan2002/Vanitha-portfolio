@@ -26,8 +26,9 @@ export const metadata: Metadata = {
     "Rajarata University of Sri Lanka",
     "UI/UX Designer",
     "Web Developer",
-    "Machine Learning Corn Disease",
-    "Homeya Smart Home IoT",
+    "CornAI Disease Classification",
+    "Byte Nest Smart Home IoT",
+    "TaskMeld Assignment Manager",
     "Sri Lanka Developer",
   ],
   authors: [{ name: "Vanitha Sivananthan" }],
@@ -48,7 +49,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth" style={{ colorScheme: "dark" }}>
+    <html lang="en" className="scroll-smooth" style={{ colorScheme: "light" }}>
       <body className={`${inter.variable} ${poppins.variable} font-sans antialiased`}>
         <ThemeProvider>{children}</ThemeProvider>
       </body>

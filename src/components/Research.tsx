@@ -9,7 +9,7 @@ export function Research() {
   const [showCertModal, setShowCertModal] = useState(false);
 
   return (
-    <section id="research" className="py-20 relative bg-slate-50/50 dark:bg-slate-900/40">
+    <section id="research" className="py-20 relative bg-emerald-50/40 dark:bg-emerald-950/25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -56,7 +56,7 @@ export function Research() {
 
               <button
                 onClick={() => setShowCertModal(true)}
-                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-primary to-accent text-white font-semibold text-xs sm:text-sm shadow-md hover:scale-105 transition-transform"
+                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-xs sm:text-sm shadow-md hover:scale-105 transition-all"
               >
                 <Eye className="w-4 h-4" />
                 <span>View Certificate</span>
@@ -104,16 +104,16 @@ export function Research() {
             <h3 className="text-xl font-bold text-gray-900 dark:text-white">
               Symposium Certificate of Presentation
             </h3>
-            <div className="h-64 rounded-2xl bg-gradient-to-tr from-slate-900 to-slate-800 border border-primary/30 flex flex-col items-center justify-center p-6 text-white space-y-3">
-              <Award className="w-16 h-16 text-amber-400 animate-bounce" />
+            <div className="h-64 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 flex flex-col items-center justify-center p-6 text-gray-900 dark:text-white space-y-3">
+              <Award className="w-16 h-16 text-amber-500 animate-bounce" />
               <p className="font-bold text-lg">Certificate of Excellence</p>
-              <p className="text-xs text-slate-300">
+              <p className="text-xs text-gray-600 dark:text-emerald-100/80">
                 Awarded to Vanitha Sivananthan for presenting machine learning corn disease research at the Undergraduate Research Symposium.
               </p>
             </div>
             <button
               onClick={() => setShowCertModal(false)}
-              className="w-full py-2.5 rounded-xl bg-primary text-white font-semibold text-sm"
+              className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-sm transition-colors"
             >
               Close Preview
             </button>

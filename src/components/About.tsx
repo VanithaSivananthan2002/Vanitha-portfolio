@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 
 export function About() {
   return (
-    <section id="about" className="py-20 relative bg-slate-50/50 dark:bg-slate-900/40">
+    <section id="about" className="py-20 relative bg-emerald-50/40 dark:bg-emerald-950/25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -37,7 +37,7 @@ export function About() {
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
                   className="glass-card p-6 rounded-2xl border border-primary/20 hover:border-primary/50 transition-all duration-300 flex items-center gap-5 group"
                 >
-                  <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center text-primary dark:text-accent group-hover:scale-110 transition-transform">
+                  <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500/15 to-teal-500/15 flex items-center justify-center text-emerald-600 dark:text-teal-400 group-hover:scale-110 transition-transform">
                     {idx === 0 ? (
                       <Code className="w-7 h-7" />
                     ) : idx === 1 ? (
@@ -64,16 +64,16 @@ export function About() {
                 Core Competencies
               </h4>
               <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 rounded-lg bg-blue-500/10 text-primary dark:text-sky-300 text-xs font-semibold border border-blue-500/20">
+                <span className="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-xs font-semibold border border-emerald-500/20">
                   UI/UX Wireframing
                 </span>
-                <span className="px-3 py-1 rounded-lg bg-sky-500/10 text-sky-600 dark:text-sky-300 text-xs font-semibold border border-sky-500/20">
+                <span className="px-3 py-1 rounded-lg bg-teal-500/10 text-teal-700 dark:text-teal-300 text-xs font-semibold border border-teal-500/20">
                   Web Applications
                 </span>
-                <span className="px-3 py-1 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 text-xs font-semibold border border-indigo-500/20">
+                <span className="px-3 py-1 rounded-lg bg-amber-500/10 text-amber-700 dark:text-amber-300 text-xs font-semibold border border-amber-500/20">
                   Machine Learning
                 </span>
-                <span className="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-300 text-xs font-semibold border border-emerald-500/20">
+                <span className="px-3 py-1 rounded-lg bg-rose-500/10 text-rose-700 dark:text-rose-300 text-xs font-semibold border border-rose-500/20">
                   Agile Management
                 </span>
               </div>

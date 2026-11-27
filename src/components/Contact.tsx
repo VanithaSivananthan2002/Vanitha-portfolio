@@ -90,7 +90,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="py-20 relative bg-slate-50/50 dark:bg-slate-900/40"
+      className="py-20 relative bg-emerald-50/40 dark:bg-emerald-950/25"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
@@ -158,7 +158,7 @@ export function Contact() {
 
                 {/* Location */}
                 <div className="flex items-center gap-4 p-4 rounded-2xl bg-gray-100/80 dark:bg-slate-800/60 border border-gray-200 dark:border-slate-700/60">
-                  <div className="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center text-accent">
+                  <div className="w-12 h-12 rounded-xl bg-teal-500/15 flex items-center justify-center text-teal-600 dark:text-teal-400">
                     <MapPin className="w-6 h-6" />
                   </div>
 
@@ -189,7 +189,7 @@ export function Contact() {
                     rel="noreferrer"
                     className="flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl glass-card text-gray-800 dark:text-slate-200 hover:text-primary dark:hover:text-accent hover:border-primary/50 text-sm font-semibold transition-all"
                   >
-                    <Linkedin className="w-4 h-4 text-blue-500" />
+                    <Linkedin className="w-4 h-4 text-emerald-600 dark:text-teal-400" />
                     <span>LinkedIn</span>
                   </a>
 
@@ -239,7 +239,7 @@ export function Contact() {
 
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold"
+                    className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white text-sm font-semibold transition-colors"
                   >
                     Send Another Message
                   </button>
@@ -326,7 +326,7 @@ export function Contact() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-r from-primary to-accent hover:from-blue-600 hover:to-sky-500 text-white font-semibold text-base shadow-lg shadow-primary/25 hover:shadow-primary/40 transition-all duration-200 disabled:opacity-50"
+                    className="w-full flex items-center justify-center gap-2 py-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-base shadow-lg shadow-emerald-600/25 hover:shadow-emerald-600/40 transition-all duration-200 disabled:opacity-50"
                   >
                     {isSubmitting ? (
                       <span>Sending Message...</span>

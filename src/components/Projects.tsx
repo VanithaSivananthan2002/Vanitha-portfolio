@@ -10,18 +10,16 @@ export function Projects() {
 
   const getProjectVisualColor = (id: string) => {
     switch (id) {
-      case "corn-disease-ml":
-        return "from-emerald-600 via-teal-700 to-slate-900";
-      case "homeya-iot":
-        return "from-blue-600 via-indigo-700 to-slate-900";
-      case "beauty-parlour-ms":
-        return "from-pink-600 via-purple-700 to-slate-900";
-      case "farmers-ms":
-        return "from-amber-600 via-orange-700 to-slate-900";
-      case "student-ms":
-        return "from-violet-600 via-cyan-700 to-slate-900";
+      case "taskmeld":
+        return "from-violet-600 via-fuchsia-700 to-stone-900";
+      case "byte-nest":
+        return "from-amber-600 via-orange-700 to-stone-900";
+      case "parlour-ms":
+        return "from-rose-600 via-pink-700 to-stone-900";
+      case "cornai":
+        return "from-emerald-600 via-teal-700 to-stone-900";
       default:
-        return "from-primary via-blue-700 to-slate-900";
+        return "from-emerald-700 via-teal-800 to-stone-900";
     }
   };
 
@@ -38,7 +36,7 @@ export function Projects() {
             Featured <span className="text-gradient">Projects</span>
           </h2>
           <p className="text-gray-600 dark:text-slate-300 text-base sm:text-lg">
-            Real-world applications in Machine Learning, IoT Smart Home automation, and Web Management Systems.
+            Real-world applications across Task Management, Smart Home IoT automation, Web Management Systems, and AI Disease Classification.
           </p>
         </div>
 
@@ -233,7 +231,7 @@ export function Projects() {
                     href={selectedProject.liveUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white font-semibold text-sm shadow-md"
+                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-sm shadow-md transition-colors"
                   >
                     <ExternalLink className="w-4 h-4" />
                     <span>Launch Live Demo</span>
@@ -244,7 +242,7 @@ export function Projects() {
                     href={selectedProject.githubUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gray-800 text-white font-semibold text-sm"
+                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/80 dark:hover:bg-emerald-900 text-emerald-900 dark:text-emerald-100 font-semibold text-sm border border-emerald-200 dark:border-emerald-800 transition-colors"
                   >
                     <Github className="w-4 h-4" />
                     <span>View Repository</span>

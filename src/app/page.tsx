@@ -21,7 +21,7 @@ export default function Home() {
   const [cvModalOpen, setCvModalOpen] = useState(false);
 
   return (
-    <main className="min-h-screen relative bg-mesh-dark dark:bg-mesh-dark transition-colors duration-300">
+    <main className="min-h-screen relative bg-[#f4faf7] dark:bg-[#07130f] bg-mesh-light dark:bg-mesh-dark transition-colors duration-300">
       {/* Ambient Cursor Spotlight */}
       <CursorGlow />
 

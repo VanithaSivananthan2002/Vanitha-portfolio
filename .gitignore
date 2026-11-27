@@ -6,3 +6,15 @@ out/
 .env*.local
 node_modules/
 node_modules/
+# Next.js generated files
+.next/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env*
+!.env.example
+
+# TypeScript build cache
+tsconfig.tsbuildinfo

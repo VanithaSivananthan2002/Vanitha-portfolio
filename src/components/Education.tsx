@@ -32,10 +32,10 @@ export function Education() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="relative pl-8 md:pl-10 border-l-2 border-primary/30 dark:border-slate-800 space-y-6"
+              className="relative pl-8 md:pl-10 border-l-2 border-emerald-500/25 dark:border-emerald-800/60 space-y-6"
             >
               {/* Timeline Icon Node */}
-              <div className="absolute -left-5 top-0 w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-accent flex items-center justify-center text-white shadow-lg shadow-primary/30">
+              <div className="absolute -left-5 top-0 w-10 h-10 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-lg shadow-emerald-600/25">
                 <GraduationCap className="w-5 h-5" />
               </div>
 
