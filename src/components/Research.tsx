@@ -99,24 +99,61 @@ export function Research() {
 
       {/* Research Certificate Modal */}
       {showCertModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
-          <div className="glass-card max-w-lg w-full rounded-3xl p-6 space-y-4 border border-primary/40 relative text-center">
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white">
-              Symposium Certificate of Presentation
-            </h3>
-            <div className="h-64 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 flex flex-col items-center justify-center p-6 text-gray-900 dark:text-white space-y-3">
-              <Award className="w-16 h-16 text-amber-500 animate-bounce" />
-              <p className="font-bold text-lg">Certificate of Excellence</p>
-              <p className="text-xs text-gray-600 dark:text-emerald-100/80">
-                Awarded to Vanitha Sivananthan for presenting machine learning corn disease research at the Undergraduate Research Symposium.
-              </p>
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md"
+          onClick={() => setShowCertModal(false)}
+        >
+          <div
+            className="glass-card max-w-2xl w-full rounded-3xl overflow-hidden border border-emerald-500/30 relative shadow-2xl shadow-emerald-900/40"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Modal Header */}
+            <div className="flex items-center justify-between px-6 py-4 border-b border-gray-200/70 dark:border-slate-700/60">
+              <div className="space-y-0.5">
+                <h3 className="text-base font-bold text-gray-900 dark:text-white font-display">
+                  Symposium Certificate of Presentation
+                </h3>
+                <p className="text-xs text-gray-500 dark:text-slate-400">
+                  Undergraduate Research Symposium · {researchData.date}
+                </p>
+              </div>
+              <div className="flex items-center gap-2">
+                <a
+                  href={researchData.certificateUrl}
+                  download
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <Award className="w-3.5 h-3.5" />
+                  <span>Download</span>
+                </a>
+                <button
+                  onClick={() => setShowCertModal(false)}
+                  className="p-2 rounded-xl hover:bg-gray-100 dark:hover:bg-slate-800 text-gray-500 dark:text-slate-400 transition-colors"
+                >
+                  <span className="text-lg font-bold leading-none">✕</span>
+                </button>
+              </div>
             </div>
-            <button
-              onClick={() => setShowCertModal(false)}
-              className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-sm transition-colors"
-            >
-              Close Preview
-            </button>
+
+            {/* Certificate Image */}
+            <div className="p-4 bg-gray-50 dark:bg-slate-900/60">
+              <img
+                src={researchData.certificateUrl}
+                alt="Symposium Certificate of Presentation"
+                className="w-full rounded-2xl object-contain max-h-[70vh] shadow-md"
+                onError={(e) => {
+                  (e.target as HTMLImageElement).style.display = "none";
+                  const parent = (e.target as HTMLElement).parentElement;
+                  if (parent && !parent.querySelector(".cert-placeholder")) {
+                    const ph = document.createElement("div");
+                    ph.className = "cert-placeholder flex flex-col items-center justify-center h-64 text-gray-400 dark:text-slate-500 space-y-3 rounded-2xl border-2 border-dashed border-gray-300 dark:border-slate-700";
+                    ph.innerHTML = `<p class="text-sm font-medium">Certificate image not found</p><p class="text-xs">Check that Cert-Symposium.jpeg is in the public/ folder</p>`;
+                    parent.appendChild(ph);
+                  }
+                }}
+              />
+            </div>
           </div>
         </div>
       )}

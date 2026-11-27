@@ -30,6 +30,8 @@ export interface Certification {
   issuer: string;
   badge: string;
   skills: string[];
+  certificateUrl?: string;   // path inside /public, e.g. "/certificates/python.jpg"
+  year?: string;
 }
 
 export interface Achievement {
@@ -64,7 +66,7 @@ export const personalData = {
   ],
   stats: [
     { label: "Projects Completed", value: "10+", number: 10 },
-    { label: "Certificates Earned", value: "8+", number: 8 },
+    { label: "Certificates Earned", value: "10+", number: 10 },
     { label: "Research Presentations", value: "1", number: 1 },
   ],
 };
@@ -229,7 +231,7 @@ export const researchData = {
     "Recognized for impactful agricultural AI application",
   ],
   date: "2024",
-  certificateUrl: "/certificates/research-presentation.jpg",
+  certificateUrl: "/Cert-Symposium.jpeg",
 };
 
 export const certificationsData: Certification[] = [
@@ -238,42 +240,80 @@ export const certificationsData: Certification[] = [
     issuer: "Professional Certification Board",
     badge: "Verified Certificate",
     skills: ["Python", "Algorithms", "Data Structures"],
+    certificateUrl: "/cert-python.jpeg",
+    year: "2023",
+  },
+  {
+    title: "Python Beginner",
+    issuer: "Professional Certification Board",
+    badge: "Verified Certificate",
+    skills: ["Python", "Basics", "Programming"],
+    certificateUrl: "/Cert-Pythonbegin.jpeg",
+    year: "2023",
   },
   {
     title: "Web Design for Beginners",
     issuer: "UI/UX & Web Institute",
     badge: "Verified Certificate",
     skills: ["HTML5", "CSS3", "Responsive Design", "Flexbox/Grid"],
+    certificateUrl: "/cert-webdesign.jpeg",
+    year: "2023",
+  },
+  {
+    title: "Web Design Beginner",
+    issuer: "UI/UX & Web Institute",
+    badge: "Verified Certificate",
+    skills: ["HTML", "CSS", "Web Basics"],
+    certificateUrl: "/Cert-Webbegin.jpeg",
+    year: "2023",
   },
   {
     title: "Project Management Foundations",
     issuer: "Project Management Institute Partner",
     badge: "Professional Badge",
     skills: ["Agile", "Scrum", "Resource Allocation", "Team Leadership"],
-  },
-  {
-    title: "Coding Foundations",
-    issuer: "Tech Academy",
-    badge: "Foundational Certificate",
-    skills: ["Logic Building", "Problem Solving", "Git Basics"],
+    certificateUrl: "/cert-projectmanagement.png",
+    year: "2023",
   },
   {
     title: "Introduction to JavaScript",
     issuer: "Web Developer Guild",
     badge: "Verified Certificate",
     skills: ["ES6+", "DOM Manipulation", "Async JS", "Fetch API"],
+    certificateUrl: "/cert-javascript.jpeg",
+    year: "2023",
   },
   {
     title: "Introduction to C Programming",
     issuer: "Computer Science Center",
     badge: "Verified Certificate",
     skills: ["Pointers", "Memory Management", "File I/O"],
+    certificateUrl: "/cert-cprogramming.jpeg",
+    year: "2022",
+  },
+  {
+    title: "Introduction to C#",
+    issuer: "Programming Academy",
+    badge: "Verified Certificate",
+    skills: ["C#", ".NET", "Object-Oriented Programming"],
+    certificateUrl: "/Cert-Csharp.jpeg",
+    year: "2023",
+  },
+  {
+    title: "SQL & Database Fundamentals",
+    issuer: "Database Institute",
+    badge: "Verified Certificate",
+    skills: ["SQL", "Database Design", "Queries"],
+    certificateUrl: "/Cert-SQL.jpeg",
+    year: "2023",
   },
   {
     title: "UI/UX Workshop",
     issuer: "Design Studio Academy",
     badge: "Specialization Badge",
     skills: ["Figma", "User Journey", "Wireframing", "Usability Testing"],
+    certificateUrl: "/cert-uiux.png",
+    year: "2024",
   },
 ];
 
