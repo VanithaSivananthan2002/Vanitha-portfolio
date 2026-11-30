@@ -63,7 +63,9 @@ export function Contact() {
       const data = await response.json();
 
       if (!response.ok) {
-        throw new Error(data.message || "Failed to send message.");
+        throw new Error(
+          data.error ? `${data.message} (${data.error})` : data.message || "Failed to send message."
+        );
       }
 
       setSubmitted(true);
