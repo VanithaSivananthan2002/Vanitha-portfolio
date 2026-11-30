@@ -32,10 +32,10 @@ export function Education() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="relative pl-8 md:pl-10 border-l-2 border-emerald-500/25 dark:border-emerald-800/60 space-y-6"
+              className="relative pl-8 md:pl-10 border-l-2 border-[#C06C47]/30 dark:border-[#6F4E37]/60 space-y-6"
             >
               {/* Timeline Icon Node */}
-              <div className="absolute -left-5 top-0 w-10 h-10 rounded-full bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white shadow-lg shadow-emerald-600/25">
+              <div className="absolute -left-5 top-0 w-10 h-10 rounded-full bg-gradient-to-tr from-[#6F4E37] to-[#C06C47] flex items-center justify-center text-white shadow-lg shadow-[#6F4E37]/25">
                 <GraduationCap className="w-5 h-5" />
               </div>
 
@@ -43,7 +43,7 @@ export function Education() {
               <div className="glass-card p-8 rounded-3xl border border-gray-200 dark:border-slate-800 space-y-6 hover:border-primary/40 transition-all duration-300">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
-                    <span className="inline-block px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold uppercase tracking-wider mb-2 border border-emerald-500/20">
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#6F4E37]/10 text-[#6F4E37] dark:text-[#E08E6D] text-xs font-bold uppercase tracking-wider mb-2 border border-[#C06C47]/25">
                       {edu.status}
                     </span>
                     <h3 className="text-2xl font-bold text-gray-900 dark:text-white font-display">

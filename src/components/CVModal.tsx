@@ -105,7 +105,7 @@ ACHIEVEMENTS:
 
           <button
             onClick={handleDownload}
-            className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 hover:scale-105 transition-all"
+            className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#6F4E37] to-[#C06C47] hover:from-[#5a3d2a] hover:to-[#a65535] text-white font-bold text-sm shadow-lg shadow-[#6F4E37]/25 hover:scale-105 transition-all"
           >
             <Download className="w-4 h-4" />
             <span>Download CV File</span>
@@ -178,7 +178,7 @@ ACHIEVEMENTS:
           </button>
           <button
             onClick={handleDownload}
-            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold text-sm transition-colors"
+            className="flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#6F4E37] to-[#C06C47] hover:from-[#5a3d2a] hover:to-[#a65535] text-white font-bold text-sm transition-colors"
           >
             <Download className="w-4 h-4" />
             <span>Download CV</span>

@@ -11,9 +11,9 @@ export function Achievements() {
       case "Award":
         return <Award className="w-6 h-6 text-amber-400" />;
       case "BookOpen":
-        return <BookOpen className="w-6 h-6 text-emerald-400" />;
+        return <BookOpen className="w-6 h-6 text-[#C06C47]" />;
       case "Cpu":
-        return <Cpu className="w-6 h-6 text-teal-500 dark:text-teal-400" />;
+        return <Cpu className="w-6 h-6 text-[#6F4E37] dark:text-[#E08E6D]" />;
       case "Figma":
         return <Palette className="w-6 h-6 text-purple-400" />;
       default:
@@ -22,7 +22,7 @@ export function Achievements() {
   };
 
   return (
-    <section className="py-16 relative bg-emerald-50/40 dark:bg-emerald-950/25">
+    <section className="py-16 relative bg-[#efe7df]/55 dark:bg-[#221812]/35">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary dark:text-accent text-xs sm:text-sm font-semibold">

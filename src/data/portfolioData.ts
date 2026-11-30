@@ -54,8 +54,8 @@ export const personalData = {
   ],
   location: "Edaippiddy, Karainagar, Jaffna, Sri Lanka",
   email: "vanithasivananthan2002@gmail.com",
-  linkedin: "https://linkedin.com/in/vanitha-sivananthan",
-  github: "https://github.com/vanithasivananthan",
+  linkedin: "https://www.linkedin.com/in/vanitha-sivananthan-97943a358/",
+  github: "https://github.com/VanithaSivananthan2002",
   bio: "I am an Information and Communication Technology undergraduate at Rajarata University of Sri Lanka. I enjoy designing beautiful user experiences, developing modern web applications, and learning emerging technologies to solve real-world problems.",
   aboutHighlights: [
     "Passion for technology & research innovation",
@@ -65,7 +65,7 @@ export const personalData = {
     "Analytical problem-solving & continuous learning",
   ],
   stats: [
-    { label: "Projects Completed", value: "10+", number: 10 },
+    { label: "Projects Completed", value: "5+", number: 5 },
     { label: "Certificates Earned", value: "10+", number: 10 },
     { label: "Research Presentations", value: "1", number: 1 },
   ],
@@ -157,7 +157,7 @@ export const projectsData: Project[] = [
       "Integrated Supabase for authentication and database management.",
     ],
     technologies: ["React.js", "React Router", "Styled Components", "Supabase"],
-    githubUrl: "https://github.com/vanithasivananthan",
+    githubUrl: "https://github.com/VanithaSivananthan2002",
     image: "/projects/taskmeld.jpg",
   },
   {
@@ -176,7 +176,7 @@ export const projectsData: Project[] = [
       "Worked with ESP32-CAM for home surveillance and video streaming.",
     ],
     technologies: ["Flutter", "Dart", "AWS IoT Core", "Firebase", "ESP8266", "ESP32-CAM"],
-    githubUrl: "https://github.com/vanithasivananthan",
+    githubUrl: "https://github.com/VanithaSivananthan2002",
     image: "/projects/byte-nest.jpg",
   },
   {
@@ -195,7 +195,7 @@ export const projectsData: Project[] = [
       "Created an admin dashboard to manage services, beauticians, and appointments.",
     ],
     technologies: ["HTML", "CSS", "PHP", "MySQL"],
-    githubUrl: "https://github.com/vanithasivananthan",
+    githubUrl: "https://github.com/VanithaSivananthan2002",
     image: "/projects/parlour-ms.jpg",
   },
   {
@@ -215,7 +215,7 @@ export const projectsData: Project[] = [
       "Integrated React, Node.js, Express, MongoDB, and Python for full-stack functionality.",
     ],
     technologies: ["MERN Stack", "Python", "TensorFlow", "CNN", "Random Forest", "OpenCV", "MongoDB"],
-    githubUrl: "https://github.com/vanithasivananthan",
+    githubUrl: "https://github.com/VanithaSivananthan2002/CornAI",
     image: "/projects/cornai.jpg",
   },
 ];

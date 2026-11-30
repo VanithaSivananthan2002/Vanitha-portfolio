@@ -9,7 +9,7 @@ export function Research() {
   const [showCertModal, setShowCertModal] = useState(false);
 
   return (
-    <section id="research" className="py-20 relative bg-emerald-50/40 dark:bg-emerald-950/25">
+    <section id="research" className="py-20 relative bg-[#efe7df]/55 dark:bg-[#221812]/35">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -56,7 +56,7 @@ export function Research() {
 
               <button
                 onClick={() => setShowCertModal(true)}
-                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-xs sm:text-sm shadow-md hover:scale-105 transition-all"
+                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#6F4E37] to-[#C06C47] hover:from-[#5a3d2a] hover:to-[#a65535] text-white font-semibold text-xs sm:text-sm shadow-md hover:scale-105 transition-all"
               >
                 <Eye className="w-4 h-4" />
                 <span>View Certificate</span>
@@ -85,7 +85,7 @@ export function Research() {
                     key={finding}
                     className="p-4 rounded-xl glass-card border border-gray-200 dark:border-slate-800 flex items-start gap-2.5"
                   >
-                    <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-[#C06C47] shrink-0 mt-0.5" />
                     <span className="text-xs sm:text-sm text-gray-700 dark:text-slate-200 font-medium">
                       {finding}
                     </span>
@@ -104,7 +104,7 @@ export function Research() {
           onClick={() => setShowCertModal(false)}
         >
           <div
-            className="glass-card max-w-2xl w-full rounded-3xl overflow-hidden border border-emerald-500/30 relative shadow-2xl shadow-emerald-900/40"
+            className="glass-card max-w-2xl w-full rounded-3xl overflow-hidden border border-[#C06C47]/30 relative shadow-2xl shadow-[#352319]/40"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
@@ -121,7 +121,7 @@ export function Research() {
                 <a
                   href={researchData.certificateUrl}
                   download
-                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#6F4E37] hover:bg-[#5a3d2a] text-white text-xs font-semibold transition-colors"
                   onClick={(e) => e.stopPropagation()}
                 >
                   <Award className="w-3.5 h-3.5" />

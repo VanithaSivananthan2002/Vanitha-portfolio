@@ -17,9 +17,9 @@ export function Projects() {
       case "parlour-ms":
         return "from-rose-600 via-pink-700 to-stone-900";
       case "cornai":
-        return "from-emerald-600 via-teal-700 to-stone-900";
+        return "from-[#6F4E37] via-[#87432A] to-[#16100C]";
       default:
-        return "from-emerald-700 via-teal-800 to-stone-900";
+        return "from-[#5a3d2a] via-[#a65535] to-[#16100C]";
     }
   };
 
@@ -199,7 +199,7 @@ export function Projects() {
                   <div className="space-y-2">
                     {selectedProject.features.map((feat) => (
                       <div key={feat} className="flex items-start gap-2 text-sm text-gray-700 dark:text-slate-300">
-                        <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                        <CheckCircle className="w-4 h-4 text-[#C06C47] shrink-0 mt-0.5" />
                         <span>{feat}</span>
                       </div>
                     ))}
@@ -231,7 +231,7 @@ export function Projects() {
                     href={selectedProject.liveUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-semibold text-sm shadow-md transition-colors"
+                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#6F4E37] to-[#C06C47] hover:from-[#5a3d2a] hover:to-[#a65535] text-white font-semibold text-sm shadow-md transition-colors"
                   >
                     <ExternalLink className="w-4 h-4" />
                     <span>Launch Live Demo</span>
@@ -242,7 +242,7 @@ export function Projects() {
                     href={selectedProject.githubUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/80 dark:hover:bg-emerald-900 text-emerald-900 dark:text-emerald-100 font-semibold text-sm border border-emerald-200 dark:border-emerald-800 transition-colors"
+                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#f2e9e1] hover:bg-[#e5d2c3] dark:bg-[#2b1f18] dark:hover:bg-[#352319] text-[#473022] dark:text-[#f2e9e1] font-semibold text-sm border border-[#dfd0c1] dark:border-[#5a3d2a] transition-colors"
                   >
                     <Github className="w-4 h-4" />
                     <span>View Repository</span>

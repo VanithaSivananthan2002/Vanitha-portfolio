@@ -46,7 +46,7 @@ export function Certifications() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: idx * 0.05 }}
-              className="glass-card p-6 rounded-3xl border border-gray-200 dark:border-slate-800 hover:border-emerald-400/50 dark:hover:border-emerald-600/50 transition-all duration-300 flex flex-col justify-between space-y-4 group"
+              className="glass-card p-6 rounded-3xl border border-gray-200 dark:border-slate-800 hover:border-[#C06C47]/50 dark:hover:border-[#E08E6D]/50 transition-all duration-300 flex flex-col justify-between space-y-4 group"
             >
               <div className="space-y-3">
                 <div className="flex items-start justify-between gap-3">
@@ -54,7 +54,7 @@ export function Certifications() {
                     {getCertIcon(cert.title)}
                   </div>
                   <div className="flex flex-col items-end gap-1.5">
-                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#6F4E37]/10 text-[#6F4E37] dark:text-[#E08E6D] text-xs font-bold border border-[#C06C47]/25">
                       <CheckCircle className="w-3.5 h-3.5" />
                       <span>{cert.badge}</span>
                     </span>
@@ -68,7 +68,7 @@ export function Certifications() {
                 </div>
 
                 <div>
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors font-display">
+                  <h3 className="text-lg font-bold text-gray-900 dark:text-white group-hover:text-[#6F4E37] dark:group-hover:text-[#E08E6D] transition-colors font-display">
                     {cert.title}
                   </h3>
                   <p className="text-xs font-medium text-gray-500 dark:text-slate-400 mt-1">
@@ -94,7 +94,7 @@ export function Certifications() {
                 {cert.certificateUrl && (
                   <button
                     onClick={() => setSelectedCert(cert)}
-                    className="w-full flex items-center justify-center gap-2 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 text-xs font-semibold border border-emerald-500/25 transition-all duration-200 group-hover:border-emerald-500/50"
+                    className="w-full flex items-center justify-center gap-2 py-2 rounded-xl bg-[#6F4E37]/10 hover:bg-[#6F4E37]/20 text-[#6F4E37] dark:text-[#E08E6D] text-xs font-semibold border border-[#C06C47]/25 transition-all duration-200 group-hover:border-[#C06C47]/50"
                   >
                     <Eye className="w-3.5 h-3.5" />
                     <span>View Certificate</span>
@@ -118,7 +118,7 @@ export function Certifications() {
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.9 }}
               transition={{ duration: 0.25 }}
-              className="glass-card max-w-2xl w-full rounded-3xl overflow-hidden border border-emerald-500/30 relative shadow-2xl shadow-emerald-900/40"
+              className="glass-card max-w-2xl w-full rounded-3xl overflow-hidden border border-[#C06C47]/30 relative shadow-2xl shadow-[#352319]/40"
               onClick={(e) => e.stopPropagation()}
             >
               {/* Modal Header */}
@@ -137,7 +137,7 @@ export function Certifications() {
                   <a
                     href={selectedCert.certificateUrl}
                     download
-                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors"
+                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#6F4E37] hover:bg-[#5a3d2a] text-white text-xs font-semibold transition-colors"
                     onClick={(e) => e.stopPropagation()}
                   >
                     <Download className="w-3.5 h-3.5" />
